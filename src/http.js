@@ -10,6 +10,8 @@ export function corsHeaders(extra = {}) {
   return {
     ...CORS_HEADERS,
     "Cache-Control": CACHE_CONTROL,
+    "CDN-Cache-Control": CACHE_CONTROL,
+    "Vercel-CDN-Cache-Control": CACHE_CONTROL,
     ...extra,
   };
 }

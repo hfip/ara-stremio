@@ -391,6 +391,7 @@ describe("stremio addon", () => {
     assert.equal(response.headers.get("access-control-allow-methods"), "GET, OPTIONS");
     assert.equal(response.headers.get("access-control-allow-headers"), "*");
     assert.match(response.headers.get("cache-control"), /s-maxage=1800/);
+    assert.match(response.headers.get("vercel-cdn-cache-control"), /s-maxage=1800/);
     assert.equal(json.id, "org.hfip.arastremio");
     assert.equal(json.version, "1.0.0");
     assert.equal(json.name, "Ara Stremio");
