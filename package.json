@@ -9,7 +9,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node src/server.js",
+    "start": "node src/local.js",
     "test": "node --test test/*.test.js"
   }
 }

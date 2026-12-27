@@ -1,5 +1,5 @@
 import http from "node:http";
-import { handleNodeRequest } from "./app.js";
+import { handleNodeRequest } from "./handler.js";
 
 const port = Number(process.env.PORT) || 7000;
 

@@ -1,3 +1,3 @@
-import { handleNodeRequest } from "../src/app.js";
+import { handleNodeRequest } from "../src/handler.js";
 
 export default handleNodeRequest;

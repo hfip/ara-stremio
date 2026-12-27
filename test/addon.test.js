@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, before, describe, test } from "node:test";
 import { cacheClear } from "../src/cache.js";
-import { handleNodeRequest } from "../src/app.js";
+import { handleNodeRequest } from "../src/handler.js";
 import { normalizeText } from "../src/normalize.js";
 
 function artwork(id) {

@@ -62,7 +62,7 @@ The test suite uses Node's built-in test runner and local fixtures that match th
 
 ## Deploy on Vercel
 
-This repository is a Node.js serverless app. `vercel.json` rewrites Stremio routes to `/api/index`.
+This repository is a Node.js serverless app. `vercel.json` rewrites Stremio routes to `/api/index`. Source files under `src/` are named so Vercel does not treat them as a framework entrypoint.
 
 1. Import the GitHub repository into Vercel.
 2. Keep the default Node.js runtime.
